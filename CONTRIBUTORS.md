@@ -6,6 +6,7 @@
 - aristsakpinis93
 - aurbac
 - bergjaak
+- chanbi
 - crupakheti
 - danystinson
 - dhawalkp
@@ -37,6 +38,7 @@
 - erezweinstein5
 - HardikThakkar94
 - brianloyal
+- ireneybean
 - jagdeep1
 - Sunil Ramachandra
 - Sandeep Raveesh-Babu
@@ -45,6 +47,7 @@
 - Evandro Franco
 - greg-aws
 - Frank Dallezotte
+- patcher9
 - Omar Elkharbotly
 - Chintan Patel
 - Shreyas Subramanian
@@ -53,4 +56,7 @@
 - sunkavar
 - joseanavarrom
 - spencer-zepelin
+- Chaitra Mathur (mchaitra007)
 - govindhi
+- Sandesh R
+- jld23
