@@ -51,7 +51,15 @@ def invocations():
 
     except Exception as e:
         logger.error(f"Error processing request: {str(e)}")
-        return jsonify({"status": "error", "message": str(e)}), 500
+        return (
+            jsonify(
+                {
+                    "status": "error",
+                    "message": "An error has occurred when processing the request",
+                }
+            ),
+            500,
+        )
 
 
 if __name__ == "__main__":
