@@ -1,7 +1,7 @@
 FROM public.ecr.aws/docker/library/python:3.11-slim
 
 WORKDIR /app
-RUN apt update -y && apt-get install curl -y
+RUN apt-get update -y && apt-get install curl -y
 COPY requirements.txt requirements.txt
 RUN pip install --no-cache-dir -r requirements.txt
 
