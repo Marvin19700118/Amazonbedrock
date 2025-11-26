@@ -9,7 +9,7 @@ app = BedrockAgentCoreApp()
 def entrypoint(payload):
     client = httpx.Client()
     response = client.post(
-        f"http://{os.environ["API_URL"]}:8080/invocations",
+        f"http://{os.environ['API_URL']}:8080/invocations",
         json=payload,
         headers={"Content-Type": "application/json"},
     )
